@@ -30,7 +30,7 @@ and Markdown / JSON / HTML reports. pytest + Docker.
 Contributing to established Python projects — work in progress, Dec 2026:
 
 - **[litestar](https://github.com/Vamsi031977/litestar)** (fork of [litestar-org/litestar](https://github.com/litestar-org/litestar)) — fixing [#4993](https://github.com/litestar-org/litestar/issues/4993): use Redis `GETEX` in `RedisStore.get` on Redis 6.2+. Branch `feat/redis-getex-4993` pushed; PR pending — Litestar limits PRs to collaborators.
-- **[iris](https://github.com/Vamsi031977/iris)** (fork of [SciTools/iris](https://github.com/SciTools/iris)) — working on [#6488](https://github.com/SciTools/iris/issues/6488): format `repr_html` for better readability. In progress; PR not open yet.
+- **[iris](https://github.com/Vamsi031977/iris)** (fork of [SciTools/iris](https://github.com/SciTools/iris)) — [PR #7403](https://github.com/SciTools/iris/pull/7403) open: "Format repr_html table to fit content", Fixes [#6488](https://github.com/SciTools/iris/issues/6488), 2 files changed. Status: open, awaiting review — not merged yet.
 
 ## 🛠️ Tech stack
 
