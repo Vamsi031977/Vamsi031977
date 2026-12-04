@@ -25,6 +25,13 @@ and Markdown / JSON / HTML reports. pytest + Docker.
 > The correct sample solution passes **100% (6/6)**; the buggy one scores
 > **50% (3/6)** with the off-by-one error caught. 10/10 tests pass.
 
+## 🌐 Open source
+
+Contributing to established Python projects — work in progress, Dec 2026:
+
+- **[litestar](https://github.com/Vamsi031977/litestar)** (fork of [litestar-org/litestar](https://github.com/litestar-org/litestar)) — fixing [#4993](https://github.com/litestar-org/litestar/issues/4993): use Redis `GETEX` in `RedisStore.get` on Redis 6.2+. Branch `feat/redis-getex-4993` pushed; PR pending — Litestar limits PRs to collaborators.
+- **[iris](https://github.com/Vamsi031977/iris)** (fork of [SciTools/iris](https://github.com/SciTools/iris)) — working on [#6488](https://github.com/SciTools/iris/issues/6488): format `repr_html` for better readability. In progress; PR not open yet.
+
 ## 🛠️ Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
