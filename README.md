@@ -29,8 +29,12 @@ and Markdown / JSON / HTML reports. pytest + Docker.
 
 Contributing to established Python projects — work in progress, Dec 2026:
 
+- **[iris](https://github.com/Vamsi031977/iris)** (fork of [SciTools/iris](https://github.com/SciTools/iris)) — 3 open PRs, awaiting review, none merged yet:
+  - [PR #7403](https://github.com/SciTools/iris/pull/7403): "Format repr_html table to fit content", Fixes [#6488](https://github.com/SciTools/iris/issues/6488)
+  - [PR #7404](https://github.com/SciTools/iris/pull/7404): "Replace CubeArithmeticCoordsTest setup methods with fixtures", part of [#6625](https://github.com/SciTools/iris/issues/6625)
+  - [PR #7405](https://github.com/SciTools/iris/pull/7405): "Add benchmarks for rectilinear interpolation", closing [#6266](https://github.com/SciTools/iris/issues/6266)
+- **Code reviews** — 10 code review comments posted across [huggingface/transformers](https://github.com/huggingface/transformers), [home-assistant/core](https://github.com/home-assistant/core), [pylint-dev/pylint](https://github.com/pylint-dev/pylint), and [SciTools/iris](https://github.com/SciTools/iris).
 - **[litestar](https://github.com/Vamsi031977/litestar)** (fork of [litestar-org/litestar](https://github.com/litestar-org/litestar)) — fixing [#4993](https://github.com/litestar-org/litestar/issues/4993): use Redis `GETEX` in `RedisStore.get` on Redis 6.2+. Branch `feat/redis-getex-4993` pushed; PR pending — Litestar limits PRs to collaborators.
-- **[iris](https://github.com/Vamsi031977/iris)** (fork of [SciTools/iris](https://github.com/SciTools/iris)) — [PR #7403](https://github.com/SciTools/iris/pull/7403) open: "Format repr_html table to fit content", Fixes [#6488](https://github.com/SciTools/iris/issues/6488), 2 files changed. Status: open, awaiting review — not merged yet.
 
 ## 🛠️ Tech stack
 
